@@ -1188,7 +1188,7 @@ CAOS35E ASM
   824 E3C5  ED 4D       INTE:	RETI
   825                   	;
   826 E3C7  DD 36 0A 00 TST5:	LD	(IX+10),0	; neuer Code
-  827 E3CB  7B          	LD	A,E
+  827 E3CB  7B          	LD	A,E		; Scancode
   828 E3CC  FE 73       	CP	73H		; Tast-Nr. SoftReset (Shift-CAPS)?
   829 E3CE  20 10       	JR	NZ,TST6		; nein
   830 E3D0  DD CB 08 5E 	BIT	3,(IX+8)	; bereits 1x gedrueckt?
@@ -5723,7 +5723,7 @@ CAOS35F ASM
  2449                   ; Syntax: %GO ADR [HL [DE [BC [A] ] ] ]
  2450                   ;
  2451 FC08  7F7F        	DW	7F7FH
- 2452 FC0A  47 4F 20 01 	DB	'GO ',1
+ 2452 FC0A  47 4F 20 01 	DB	'GO ',1		; Menuewort nicht sichtbar durch Leerzeichen
  2453 FC0E  B7          	OR	A
  2454 FC0F  CA F34F     	JP	Z,ERRM		; mindestens 1 Argument erforderlich
  2455 FC12  AF          	XOR	A
@@ -5866,7 +5866,7 @@ CAOS35F ASM
  2583 FCF1  E33A        	DW	SHLOCK	; 16=CAPS
  2584 FCF3  E345        	DW	DUMMY	; 17
  2585 FCF5  E20C        	DW	CEL	; 18
- 2586 FCF7  E2A9        	DW	CRN	; 9=CCR
+ 2586 FCF7  E2A9        	DW	CRN	; 19=CCR
  2587 FCF9  E255        	DW	INS	; 1A
  2588 FCFB  E359        	DW	ESCPRG	; 1B
  2589 FCFD  E345        	DW	DUMMY	; 1C=LIST
@@ -6150,5 +6150,4 @@ FE00FFFFINC
  0 Error(s) Detected.
  4224 Absolute Bytes. 736 Symbols Detected.
  u
-   69 FFB0  00 00 44 44 	DB	000H, 000H, 044H, 044H, 028H, 028H, 010H, 000H	; 76h v
-   70 FFB8  00 00 44 44 	D
+   69 FFB0  00 00 44 44 	DB	000H, 000H, 044H, 044H,

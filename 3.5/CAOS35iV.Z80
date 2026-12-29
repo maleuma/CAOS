@@ -19,7 +19,7 @@ DATUM	MACRO
 V24	EQU	1		; 0 erzeugt Centronics-Version (M001)
 				; 1 erzeugt V.24-Version (M003)
 DUENN	EQU	1		; 0 = Zeichensatz klassisch, 1 = Zeichensatz duenn
-SEEK	EQU	1		; 0 erzeugt Version mit AUTOSWITCH USER-ROM
+SEEK	EQU	0		; 0 erzeugt Version mit AUTOSWITCH USER-ROM
 				; 1 erzeugt Version mit Bytesuche im Speicher
 ; Portadressen
 SIO	EQU	08H		; M003 SIO PORT A

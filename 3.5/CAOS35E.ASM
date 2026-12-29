@@ -824,7 +824,7 @@ TST4:	POP	AF
 INTE:	RETI
 	;
 TST5:	LD	(IX+10),0	; neuer Code
-	LD	A,E
+	LD	A,E		; Scancode
 	CP	73H		; Tast-Nr. SoftReset (Shift-CAPS)?
 	JR	NZ,TST6		; nein
 	BIT	3,(IX+8)	; bereits 1x gedrueckt?

@@ -2449,7 +2449,7 @@ ELSE
 ; Syntax: %GO ADR [HL [DE [BC [A] ] ] ]
 ;
 	DW	7F7FH
-	DB	'GO ',1
+	DB	'GO ',1		; Menuewort nicht sichtbar durch Leerzeichen
 	OR	A
 	JP	Z,ERRM		; mindestens 1 Argument erforderlich
 	XOR	A
@@ -2583,7 +2583,7 @@ CRTTAB:	DW	DUMMY	; 00
 	DW	SHLOCK	; 16=CAPS
 	DW	DUMMY	; 17
 	DW	CEL	; 18
-	DW	CRN	; 9=CCR
+	DW	CRN	; 19=CCR
 	DW	INS	; 1A
 	DW	ESCPRG	; 1B
 	DW	DUMMY	; 1C=LIST
