@@ -14,7 +14,7 @@
 	DW	4000H		; AADR
 	DW	8000H		; EADR+1
 	DS	97,0
-	DB	'28.07.2026'	; Versionsdatum
+	DB	'15.08.2026'	; Versionsdatum
 
 ; Der CAOS-ROM besitzt 2 Ebenen:
 ; Ebene 0	CAOS 3.1	; 1:1 wie im Original BM604
